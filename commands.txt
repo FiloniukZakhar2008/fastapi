@@ -1,0 +1,6 @@
+Послідовність команд для виконання лаби:
+1. Збірка та запуск: docker-compose up -d --build
+2. Перевірка статусів: docker ps
+3. Перевірка бібліотек у контейнері: docker-compose exec web pip list
+4. Перегляд логів: docker-compose logs -f web
+5. Зупинка проекту: docker-compose down
